@@ -190,7 +190,7 @@ def check_mobile(tmp: Path) -> None:
     text = dart.read_text(encoding="utf-8")
     check("mobile e2e: AppColors + AppTheme present",
           "class AppColors" in text and "class AppTheme" in text)
-    check("mobile e2e: brand color value present", "0xFF1B7A67" in text.upper())
+    check("mobile e2e: brand color value present", "0XFF1B7A67" in text.upper())
 
 
 def check_router(tmp: Path) -> None:

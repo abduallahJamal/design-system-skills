@@ -6,8 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 ## [Unreleased]
 
 ### Roadmap
-- Wave 2: `wpf-design-system` + `mobile-design-system` (Flutter) adapters.
 - Wave 3: `design-system` router skill + final docs.
+
+### Added (Wave 2 — 2026-12-09)
+- `wpf-design-system` skill: tokens → `Theme.xaml`/`Theme.Dark.xaml` ResourceDictionaries (scale + semantic brushes, font families/sizes, corner radii) with implicit Window/Button/TextBox/Label/DataGridColumnHeader styles referencing resources only, plus App.xaml integration guide.
+- `mobile-design-system` skill: tokens → Flutter `app_theme.dart` (`AppColors` incl. dark variants, Material 3 `AppTheme.light()/dark()`, 48dp button minimum) + `fonts-snippet.yaml` for pubspec registration.
 
 ## [1.0.0] — 2026-12-09 (Wave 1)
 

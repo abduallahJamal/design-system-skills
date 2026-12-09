@@ -1,0 +1,6 @@
+interface:
+  display_name: "WPF Design System"
+  short_description: "Generate WPF ResourceDictionaries (brushes, fonts, implicit styles, light+dark) from design tokens."
+  default_prompt: "اعمل ديزاين سيستم WPF: build tokens first, then generate Theme.xaml dictionaries and show me the App.xaml merge snippet."
+policy:
+  allow_implicit_invocation: true

@@ -2,9 +2,9 @@
 
 **ملف `tokens.json` واحد هو مصدر الحقيقة لكل قيم التصميم — الألوان والخطوط العربية والمسافات والظلال والحركة — وكل منصة بتتولّد منه تلقائياً: CSS لـ الويب، وXAML لـ WPF، وثيم Dart لـ Flutter. سكيلز لـ OpenCode وClaude Code وCodex CLI وDeepSeek Harness.**
 
-> الموجة الأولى من ثلاث: `design-tokens` و`web-design-system` متاحان الآن. `wpf-design-system` و`mobile-design-system` (الموجة 2) والراوتر `design-system` (الموجة 3) يتبعان في نفس الريبو — انظر خارطة الطريق في [CHANGELOG.md](CHANGELOG.md).
+> الموجة الثانية من ثلاث: `design-tokens` و`web-design-system` و`wpf-design-system` و`mobile-design-system` متاحون الآن. الراوتر `design-system` (الموجة 3) يتبع في نفس الريبو — انظر خارطة الطريق في [CHANGELOG.md](CHANGELOG.md).
 
-[![CI](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml/badge.svg?label=CI)](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml) [![Skills](https://img.shields.io/badge/Skills-2%20(5%20planned)-8250DF?style=flat-square)](#السكيلز) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE) [![English Docs](https://img.shields.io/badge/English%20Docs-1E2F83?style=flat-square)](README.md)
+[![CI](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml/badge.svg?label=CI)](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml) [![Skills](https://img.shields.io/badge/Skills-4%20(5%20planned)-8250DF?style=flat-square)](#السكيلز) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE) [![English Docs](https://img.shields.io/badge/English%20Docs-1E2F83?style=flat-square)](README.md)
 
 **[🇬🇧 English](README.md)** · **🇪🇬 العربية**
 
@@ -22,8 +22,8 @@
 | :--- | :--- | :--- | :--- |
 | **[`design-tokens`](skills/design-tokens/SKILL.md)** | مخطط التوكنز (ألوان، دلالات، خطوط عربية أولاً، مسافات، انحناءات، ظلال، حركة، وضع ليلي) + البناء | `token_build.py` | حلّال مراجع + تباين WCAG (T2) + تطابق منصات (T3) |
 | **[`web-design-system`](skills/web-design-system/SKILL.md)** | التوكنز ← صفحة ستايل جايد ذاتية + مكوّنات ويب (عربي RTL + ليلي) | `build_styleguide.py` | خصائص منطقية (T4) + صفر ألوان صلبة (T5) |
-| `wpf-design-system` *(الموجة 2)* | التوكنز ← ResourceDictionaries لـ WPF + أستايلات تحكم | `build_wpf.py` | توليد XAML + فحوص سلامة وتطابق |
-| `mobile-design-system` *(الموجة 2)* | التوكنز ← ثيم Flutter | `build_flutter.py` | توليد Dart + فحوص تطابق قيم |
+| **[`wpf-design-system`](skills/wpf-design-system/SKILL.md)** | التوكنز ← ResourceDictionaries لـ WPF (نهاري + ليلي) + أستايلات تحكم | `build_wpf.py` | توليد XAML + فحوص سلامة وتطابق |
+| **[`mobile-design-system`](skills/mobile-design-system/SKILL.md)** | التوكنز ← ثيم Flutter كامل (`AppColors` + Material 3) | `build_flutter.py` | توليد Dart + فحوص تطابق قيم |
 | الراوتر `design-system` *(الموجة 3)* | استقبال الطلب (براند/منصات) ← توليد التوكنز ← تشغيل المحولات | `plan_design_system.py` | توليد من قوالب جاهزة مُتحقق منه |
 
 ## 🛡️ البوابات (T1–T5)
@@ -54,6 +54,8 @@ cd design-system-skills
 python skills/design-tokens/scripts/token_build.py --tokens examples/brand-tokens.json --check
 python skills/design-tokens/scripts/token_build.py --tokens examples/brand-tokens.json --out-dir design-tokens-out
 python skills/web-design-system/scripts/build_styleguide.py --tokens-css design-tokens-out/tokens.css --tokens examples/brand-tokens.json --out styleguide.html
+python skills/wpf-design-system/scripts/build_wpf.py --tokens examples/brand-tokens.json --out-dir Themes
+python skills/mobile-design-system/scripts/build_flutter.py --tokens examples/brand-tokens.json --out-dir lib/theme
 python scripts/validate.py
 ```
 
@@ -65,6 +67,8 @@ python scripts/validate.py
 design-system-skills/
 ├── skills/design-tokens/              # الموجة 1: SKILL.md + scripts/token_build.py
 ├── skills/web-design-system/          # الموجة 1: SKILL.md + scripts/build_styleguide.py
+├── skills/wpf-design-system/          # الموجة 2: SKILL.md + scripts/build_wpf.py
+├── skills/mobile-design-system/       # الموجة 2: SKILL.md + scripts/build_flutter.py
 ├── examples/brand-tokens.json         # براند مثال كامل (نهاري + ليلي)
 ├── examples/sample-output/styleguide.html
 ├── .opencode/ .claude/ .agents/ .dsh/  # نسخ متزامنة للمصدر

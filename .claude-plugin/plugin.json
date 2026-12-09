@@ -5,6 +5,6 @@
   "author": {
     "name": "Abduallah Jamal"
   },
-  "skills": ["./skills/design-tokens", "./skills/web-design-system"],
+  "skills": ["./skills/design-tokens", "./skills/web-design-system", "./skills/wpf-design-system", "./skills/mobile-design-system"],
   "license": "MIT"
 }

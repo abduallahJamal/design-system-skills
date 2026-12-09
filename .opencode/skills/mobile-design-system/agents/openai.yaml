@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mobile Design System"
+  short_description: "Generate Flutter AppColors + Material 3 ThemeData (light/dark) and fonts snippet from design tokens."
+  default_prompt: "اعمل ديزاين سيستم فلاتر: build tokens first, then generate app_theme.dart and the pubspec fonts snippet."
+policy:
+  allow_implicit_invocation: true
