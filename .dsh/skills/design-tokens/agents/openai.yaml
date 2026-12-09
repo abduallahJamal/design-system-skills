@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Tokens"
+  short_description: "Author and build design tokens (colors, type, spacing, motion) into CSS, WPF XAML and Flutter Dart with contrast + parity gates."
+  default_prompt: "ابنِ ديزاين سيستم: create tokens.json for this brand, run token_build.py --check, and generate outputs for web, WPF and Flutter."
+policy:
+  allow_implicit_invocation: true

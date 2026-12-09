@@ -1,0 +1,10 @@
+{
+  "name": "design-system-skills",
+  "version": "1.0.0",
+  "description": "Design-token pipeline generating CSS, WPF XAML and Flutter themes from one tokens.json, with contrast and cross-platform parity gates.",
+  "author": {
+    "name": "Abduallah Jamal"
+  },
+  "skills": ["./skills/design-tokens", "./skills/web-design-system"],
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "design-system-skills",
+  "owner": {
+    "name": "Abduallah Jamal"
+  },
+  "metadata": {
+    "description": "One token source of truth generating web, WPF and Flutter design systems.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "design-system-skills",
+      "source": "./",
+      "description": "Tokens in, every platform themed — contrast and parity proven.",
+      "version": "1.0.0"
+    }
+  ]
+}

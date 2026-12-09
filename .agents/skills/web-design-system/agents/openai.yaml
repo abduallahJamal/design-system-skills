@@ -1,0 +1,6 @@
+interface:
+  display_name: "Web Design System"
+  short_description: "Generate a self-contained styleguide page and web components from design tokens (RTL + dark mode)."
+  default_prompt: "اعمل ديزاين سيستم للموقع: build tokens first, then generate the styleguide.html and show me the components."
+policy:
+  allow_implicit_invocation: true
