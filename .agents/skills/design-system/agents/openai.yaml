@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design System Router"
+  short_description: "Intake a brand, scaffold tokens.json, then run token build + web/WPF/Flutter adapters with gate evidence."
+  default_prompt: "اعمل ديزاين سيستم كامل: ask me the intake questions, scaffold tokens, prove them, then generate every platform I picked."
+policy:
+  allow_implicit_invocation: true

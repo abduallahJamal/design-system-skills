@@ -2,9 +2,9 @@
 
 **ملف `tokens.json` واحد هو مصدر الحقيقة لكل قيم التصميم — الألوان والخطوط العربية والمسافات والظلال والحركة — وكل منصة بتتولّد منه تلقائياً: CSS لـ الويب، وXAML لـ WPF، وثيم Dart لـ Flutter. سكيلز لـ OpenCode وClaude Code وCodex CLI وDeepSeek Harness.**
 
-> الموجة الثانية من ثلاث: `design-tokens` و`web-design-system` و`wpf-design-system` و`mobile-design-system` متاحون الآن. الراوتر `design-system` (الموجة 3) يتبع في نفس الريبو — انظر خارطة الطريق في [CHANGELOG.md](CHANGELOG.md).
+> المجموعة مكتملة (5 سكيلز): `design-tokens` · `web-design-system` · `wpf-design-system` · `mobile-design-system` · الراوتر `design-system`.
 
-[![CI](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml/badge.svg?label=CI)](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml) [![Skills](https://img.shields.io/badge/Skills-4%20(5%20planned)-8250DF?style=flat-square)](#السكيلز) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE) [![English Docs](https://img.shields.io/badge/English%20Docs-1E2F83?style=flat-square)](README.md)
+[![CI](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml/badge.svg?label=CI)](https://github.com/abduallahJamal/design-system-skills/actions/workflows/validate.yml) [![Skills](https://img.shields.io/badge/Skills-5-8250DF?style=flat-square)](#السكيلز) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE) [![English Docs](https://img.shields.io/badge/English%20Docs-1E2F83?style=flat-square)](README.md)
 
 **[🇬🇧 English](README.md)** · **🇪🇬 العربية**
 
@@ -24,7 +24,7 @@
 | **[`web-design-system`](skills/web-design-system/SKILL.md)** | التوكنز ← صفحة ستايل جايد ذاتية + مكوّنات ويب (عربي RTL + ليلي) | `build_styleguide.py` | خصائص منطقية (T4) + صفر ألوان صلبة (T5) |
 | **[`wpf-design-system`](skills/wpf-design-system/SKILL.md)** | التوكنز ← ResourceDictionaries لـ WPF (نهاري + ليلي) + أستايلات تحكم | `build_wpf.py` | توليد XAML + فحوص سلامة وتطابق |
 | **[`mobile-design-system`](skills/mobile-design-system/SKILL.md)** | التوكنز ← ثيم Flutter كامل (`AppColors` + Material 3) | `build_flutter.py` | توليد Dart + فحوص تطابق قيم |
-| الراوتر `design-system` *(الموجة 3)* | استقبال الطلب (براند/منصات) ← توليد التوكنز ← تشغيل المحولات | `plan_design_system.py` | توليد من قوالب جاهزة مُتحقق منه |
+| **الراوتر [`design-system`](skills/design-system/SKILL.md)** | استقبال الطلب (براند/منصات) ← توليد التوكنز ← تشغيل المحولات ← تقرير | `plan_design_system.py` | توليد من قوالب جاهزة مُتحقق منه عبر token_build |
 
 ## 🛡️ البوابات (T1–T5)
 
@@ -69,6 +69,7 @@ design-system-skills/
 ├── skills/web-design-system/          # الموجة 1: SKILL.md + scripts/build_styleguide.py
 ├── skills/wpf-design-system/          # الموجة 2: SKILL.md + scripts/build_wpf.py
 ├── skills/mobile-design-system/       # الموجة 2: SKILL.md + scripts/build_flutter.py
+├── skills/design-system/              # الموجة 3 (راوتر): SKILL.md + scripts/plan_design_system.py
 ├── examples/brand-tokens.json         # براند مثال كامل (نهاري + ليلي)
 ├── examples/sample-output/styleguide.html
 ├── .opencode/ .claude/ .agents/ .dsh/  # نسخ متزامنة للمصدر

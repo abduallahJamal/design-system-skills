@@ -5,8 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+### Added (Wave 3 — 2026-12-09)
+- `design-system` router skill: intake (brand name, preset/color, platforms, Arabic, dark mode) → scaffold `tokens.json` via `scripts/plan_design_system.py` (teal/navy/plum presets, optional `--primary600` override) → token gates → platform adapters → evidence report. Suite complete: 5 skills.
+
 ### Roadmap
-- Wave 3: `design-system` router skill + final docs.
+- Native adapters (SwiftUI / Jetpack Compose) feeding from the same tokens.json — no schema change needed.
 
 ### Added (Wave 2 — 2026-12-09)
 - `wpf-design-system` skill: tokens → `Theme.xaml`/`Theme.Dark.xaml` ResourceDictionaries (scale + semantic brushes, font families/sizes, corner radii) with implicit Window/Button/TextBox/Label/DataGridColumnHeader styles referencing resources only, plus App.xaml integration guide.
